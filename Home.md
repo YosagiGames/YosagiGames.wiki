@@ -4,6 +4,6 @@ Somos uma **empresa fantasia**, criada para o desenvolvimento do nosso **TCC** (
 
 Em nosso projeto, trazemos questionamentos à tona: "Por que os jogos retrôs, na época com poucos gráficos e mecânicas inovadoras nos satisfaziam tanto? Por que atualmente, o mercados de games implora por jogos e conteúdos que pareçam filmes?" As dúvidas nos surgiram, então assim nasceu nosso projeto! 
 
-Para descobrir mais sobre nossa criação e integrantes, nos acompanhe em nossos Repositórios e Instagram! 
+Para descobrir mais sobre nossa criação e integrantes, nos acompanhe em nossos [Repositórios](https://github.com/YosagiGames?tab=repositories) e [Instagram!](https://www.instagram.com/yosagi.games/)
 
 
