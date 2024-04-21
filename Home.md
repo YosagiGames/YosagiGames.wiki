@@ -6,4 +6,12 @@ Em nosso projeto, trazemos questionamentos à tona: "Por que os jogos retrôs, n
 
 Para descobrir mais sobre nossa criação e integrantes, nos acompanhe em nossos [Repositórios](https://github.com/YosagiGames?tab=repositories) e [Instagram!](https://www.instagram.com/yosagi.games/)
 
+### Missão
+- Trazer entretenimento, inovação e criatividade para o mundo dos jogos.
+### Visão 
+- Ter reconhecimento, trazer mais atenção e valor a indústria de jogos brasileiros e indie.
+### Valores
+- Nós prezamos o respeito, a ética e a recognição da área de desenvolvimento de jogos.
+
+
 
